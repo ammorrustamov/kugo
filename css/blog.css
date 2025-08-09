@@ -1,0 +1,648 @@
+/* ===== UMUMIY STILLAR VA SOZLAMALAR ===== */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    background-color: #fff;
+    color: #212529;
+    /* margin-left: 2000px;
+    margin-right: 3000px; */
+}
+   .top-bar {
+
+          gap: 800px;
+            font-size: 13px;
+            color: #aaa;
+            background: #fff;
+            padding: 6px 0;
+            letter-spacing: 0.1px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        .top-bar span {
+            margin-right: 24px;
+        }
+        .top-bar .icons {
+            display: inline-block;
+            margin-right: 12px;
+        }
+        .top-bar .icons i {
+            margin: 0 4px;
+        }
+        .top-bar .phone {
+            margin-right: 14px;
+            color: #333;
+        }
+
+        /* Header main */
+        .main-header {
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 40px 12px 38px;
+        }
+        .main-header .logo {
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #222;
+        }
+        .main-header .catalog-btn {
+            background: #7C73FF;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            padding: 9px 23px;
+            margin-left: 20px;
+            cursor: pointer;
+        }
+        .main-header .search-bar {
+            display: flex;
+            flex: 1;
+            max-width: 520px;
+            margin: 0 36px;
+            border-radius: 8px;
+            background: #F8FAFF;
+            border: 1.5px solid #e8ebfd;
+        }
+        .main-header select,
+        .main-header input[type="text"] {
+            border: none;
+            background: transparent;
+            font-size: 16px;
+            margin: 0;
+            outline: none;
+            padding: 13px 12px;
+        }
+        .main-header select {
+            color: #888;
+            font-weight: 500;
+        }
+        .main-header input[type="text"] {
+            width: 100%;
+        }
+        .main-header .search-btn {
+            background: #7C73FF;
+            border: none;
+            border-top-right-radius: 7px;
+            border-bottom-right-radius: 7px;
+            color: #fff;
+            font-size: 19px;
+            width: 48px;
+            cursor: pointer;
+        }
+        .main-header .icons {
+            display: flex;
+            align-items: center;
+        }
+        .main-header .icons i {
+            font-size: 22px;
+            color: #7C73FF;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+        .main-header .cart {
+            font-size: 17px;
+            margin-left: 8px;
+            color: #343045;
+            cursor: pointer;
+        }
+
+        /* Nav bar */
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            background: #F8FAFF;
+            padding: 0 36px;
+            border-bottom: 1px solid #eaeaea;
+            padding-left: 300px;
+        }
+        .nav-menu a {
+            text-decoration: none;
+            color: #656A6F;
+            margin-right: 24px;
+            font-size: 15px;
+            padding: 18px 3px 13px 3px;
+            position: relative;
+        }
+        .nav-menu .active {
+            color: #7C73FF;
+            font-weight: 500;
+        }
+        .nav-menu .blue-btn {
+            background: #e8ebfd;
+            color: #7C73FF;
+            border: none;
+            border-radius: 6px;
+            padding: 5px 13px;
+            margin-right: 20px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .nav-menu .sale {
+            background: #7C73FF;
+            color: #fff;
+            font-size: 14px;
+            border-radius: 50%;
+            padding: 1.5px 7px;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.page-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* ===== HEADER STILLARI ===== */
+.site-header {
+    padding: 15px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #212529;
+}
+
+.search-form {
+    flex-grow: 1;
+    margin: 0 40px;
+    position: relative;
+}
+
+.search-form input {
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-form button {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background-color: #6a5be2;
+    color: white;
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 25px;
+    font-size: 22px;
+}
+
+/* ===== ASOSIY KONTENT STILLARI ===== */
+.main-content {
+    padding: 40px 0;
+}
+
+/* Blog sarlavha banneri */
+.blog-promo-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #6a5be2;
+    color: white;
+    padding: 20px 40px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+}
+
+.blog-promo-banner h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+.blog-promo-banner img {
+    height: 70px;
+    border-radius: 8px;
+}
+
+/* Blog postlari seti */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.blog-card {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s ease-in-out;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.blog-card__image-link img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.blog-card__content {
+    padding: 20px;
+}
+
+.blog-card__title {
+    font-size: 18px;
+    margin: 0 0 15px 0;
+    line-height: 1.4;
+    height: 50px; /* 2 qator sig'ishi uchun */
+    overflow: hidden;
+}
+
+.blog-card__meta {
+    display: flex;
+    gap: 15px;
+    font-size: 13px;
+    color: #6c757d;
+}
+
+.blog-card__meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Sahifalash (Pagination) */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    gap: 8px;
+}
+
+.pagination a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    color: #212529;
+    font-weight: 500;
+}
+
+.pagination a.active, .pagination a:hover {
+    background-color: #6a5be2;
+    color: white;
+    border-color: #6a5be2;
+}
+
+.pagination a.disabled {
+    color: #adb5bd;
+    pointer-events: none;
+    background-color: #f8f9fa;
+}
+
+
+/* "Siz ko'rganlar" bo'limi */
+.viewed-products-section {
+    margin-top: 60px;
+}
+
+.section-title {
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.products-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto; /* Javascript bilan yaxshilanadi */
+    padding-bottom: 15px; /* Skrollbar uchun joy */
+}
+
+.product-card {
+    flex: 0 0 220px; /* Har bir karta eni */
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+.product-title {
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 0 10px 0;
+}
+.product-price {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+}
+.buy-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #6a5be2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+/* ===== FOOTER STILLARI (AVVALGI KODDAN OLINGAN) ===== */
+.kugoo-footer { font-size: 14px; }
+.kugoo-footer a { color: #555; transition: color 0.3s; }
+.kugoo-footer a:hover { color: #007bff; }
+.kugoo-footer__link-list { list-style: none; padding: 0; margin: 0; }
+.kugoo-footer__container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+.kugoo-footer__promo-banner { background-color: #6a5be2; color: white; padding: 30px 0; }
+.kugoo-footer__promo-content { display: flex; justify-content: space-between; align-items: center; }
+.kugoo-footer__promo-title { margin: 0; font-size: 18px; font-weight: 500; max-width: 450px; line-height: 1.4; }
+.kugoo-footer__promo-form { display: flex; gap: 10px; }
+.kugoo-footer__promo-form input { border: none; border-radius: 8px; padding: 12px 15px; width: 250px; background-color: #8174e9; color: white; }
+.kugoo-footer__promo-form input::placeholder { color: #dcd9fa; }
+.kugoo-footer__promo-form button { border: none; border-radius: 8px; padding: 12px 25px; background-color: white; color: #6a5be2; font-weight: 600; cursor: pointer; }
+.kugoo-footer__main { background-color: #f8f9fa; padding: 50px 0; border-bottom: 1px solid #e9ecef; }
+.kugoo-footer__grid { display: grid; grid-template-columns: 1fr 1.5fr 2fr 1fr; gap: 40px; }
+.kugoo-footer__column-title { margin-top: 0; margin-bottom: 20px; font-size: 16px; font-weight: 600; }
+.kugoo-footer__link-list li { margin-bottom: 12px; }
+.kugoo-footer__buyers-links { display: flex; gap: 40px; }
+.kugoo-footer__contact-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.kugoo-footer__contact-item { line-height: 1.5; }
+.kugoo-footer__contact-item span { display: block; color: #6c757d; font-size: 13px; }
+.kugoo-footer__contact-item strong { display: block; font-size: 16px; margin: 2px 0; }
+.kugoo-footer__contact-item small, .kugoo-footer__contact-item p { color: #6c757d; margin: 0; }
+.kugoo-footer__call-order { text-align: right; }
+.kugoo-footer__call-order a { color: #007bff; font-weight: 500; }
+.kugoo-footer__extra-info { background-color: #f8f9fa; padding: 20px 0; }
+.kugoo-footer__extra-content { display: flex; justify-content: space-between; align-items: center; }
+.kugoo-footer__app-links { display: flex; align-items: center; gap: 15px; }
+.kugoo-footer__logo { font-size: 24px; font-weight: bold; }
+.kugoo-footer__app-links img { height: 40px; }
+.kugoo-footer__social-links { display: flex; gap: 10px; }
+.kugoo-footer__social-links a { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid #e9ecef; border-radius: 8px; background-color: white; font-size: 13px; font-weight: 500; }
+.kugoo-footer__social-links a i { font-size: 16px; }
+.kugoo-footer__social-links a small { color: #6c757d; }
+.kugoo-footer__bottom-bar { background-color: #f8f9fa; padding: 20px 0; border-top: 1px solid #e9ecef; }
+.kugoo-footer__bottom-content { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #6c757d; }
+.kugoo-footer__legal-links a { margin-right: 20px; color: #6c757d; }
+.kugoo-footer__payment-info { display: flex; align-items: center; gap: 25px; }
+.kugoo-footer__payment-icons { display: flex; align-items: center; gap: 10px; }
+.kugoo-footer__payment-icons img { height: 24px; }
+.kugoo-footer__online-chat { display: flex; align-items: center; gap: 8px; }
+.kugoo-footer__online-chat i { font-size: 20px; }
+
+/* Umumiy stillar */
+/* body { */
+    /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+} */
+
+/* Mahsulot kartochkasi uchun konteyner */
+.product-card {
+    width: 320px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Kartochkaning yuqori qismi (rasm) */
+.card-header {
+    position: relative;
+    background-color: #f7f7f7;
+    padding: 10px;
+}
+
+.product-image {
+    width: 100%;
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #72cf4a;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.compare-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #f0f0f0;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    color: #555;
+}
+
+/* Kartochkaning pastki qismi (ma'lumotlar) */
+.card-body {
+    background-color: #1c1c1e;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.product-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+    color: #f0f0f0;
+}
+
+/* Xususiyatlar bloki */
+.specs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.spec-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    color: #c7c7c7;
+}
+
+.spec-item i {
+    font-size: 18px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Narx va harakat tugmalari */
+.price-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.price-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.old-price {
+    font-size: 16px;
+    color: #8e8e93;
+    text-decoration: line-through;
+}
+
+.new-price {
+    font-size: 26px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.icon-btn {
+    background-color: transparent;
+    border: 1px solid #5a5a5f;
+    color: #fff;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.icon-btn:hover {
+    background-color: #3a3a3c;
+}
+
+/* Sotib olish tugmasi */
+.buy-button {
+    width: 100%;
+    background-color: #6c5ce7;
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.buy-button:hover {
+    background-color: #5848d3;
+}
+/* ===== MOSLASHUVCHANLIK (RESPONSIVENESS) ===== */
+@media (max-width: 1024px) {
+    .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .search-form {
+        margin: 0 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .logo {
+        width: 100%;
+        text-align: center;
+    }
+    .search-form {
+        order: 3;
+        width: 100%;
+        margin: 0;
+    }
+    .header-actions {
+        order: 2;
+        flex-grow: 1;
+        justify-content: center;
+    }
+    
+    .blog-promo-banner {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .blog-promo-banner h1 {
+        font-size: 28px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Footer moslashuvchanligi */
+    .kugoo-footer__grid { grid-template-columns: 1fr 1fr; }
+    .kugoo-footer__column--contacts { grid-column: 1 / -1; }
+    .kugoo-footer__call-order { text-align: left; }
+    .kugoo-footer__promo-content, .kugoo-footer__extra-content, .kugoo-footer__bottom-content { flex-direction: column; gap: 20px; text-align: center; }
+}
+
+@media (max-width: 480px) {
+     .kugoo-footer__grid { grid-template-columns: 1fr; }
+}
